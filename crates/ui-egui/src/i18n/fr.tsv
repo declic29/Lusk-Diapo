@@ -2115,6 +2115,9 @@ WordArt Styles	Styles WordArt
 Wrap Text in Shape	Renvoyer le texte à la ligne dans la forme
 # ─── Fenêtres de mise à jour ───
 All releases are listed at {url}	Toutes les versions sont sur {url}
+Cannot auto-update this installation type. Please download manually.	Ce type d'installation ne se met pas à jour tout seul. Téléchargez la nouvelle version vous-même.
+Close {app}	Fermer {app}
+Save or close your open work first; the update restarts the app.	Enregistrez ou fermez d'abord vos documents : la mise à jour redémarre l'application.
 Check Again	Rechercher à nouveau
 Checking for updates…	Recherche des mises à jour…
 Close {app} to finish	Fermez {app} pour terminer
