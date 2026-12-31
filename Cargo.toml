@@ -6,7 +6,7 @@ exclude = ["vendor"]
 default-members = ["crates/*", "apps/deckcraft", "apps/deckcraft-cli"]
 
 [workspace.package]
-version = "1.0.2"
+version = "1.0.3"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -78,6 +78,10 @@ arboard = { version = "3.6", default-features = false }
 unsafe_code = "forbid"
 
 [workspace.lints.clippy]
+# Lusk Diapo : clippy 1.100 (sur GitHub depuis fin novembre 2026) étend cette règle de style aux
+# index de champs (`t.rows[r]`) et signale des boucles `for r in 0..n` correctes ; on la coupe,
+# comme pour Lusk Texte, Lusk Tab et Lusk PDF.
+needless_range_loop = "allow"
 cognitive_complexity = "deny"
 too_many_arguments = "deny"
 wildcard_imports = "deny"

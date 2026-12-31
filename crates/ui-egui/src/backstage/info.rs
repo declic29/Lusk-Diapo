@@ -1,9 +1,10 @@
 use super::{Backstage, Icon, Outcome, RichText, Sense, SlideApp, Tokens, Ui, dim, heading, json, theme, vec2};
 
-/// Save As and Change File Type: (id for [`SlideApp::export_as`], label, detail).
-pub const SAVE_TYPES: [(&str, &str, &str); 7] = [
+/// Save As and Change File Type: (id for [`SlideApp::export_as`], label, detail). Lusk Diapo :
+/// without DeckCraft's own `.deckcraft` format, which only Lusk Diapo opens; presentations are
+/// saved as PowerPoint files (`.deckcraft` files still open).
+pub const SAVE_TYPES: [(&str, &str, &str); 6] = [
     ("pptx", "PowerPoint Presentation (*.pptx)", "Opens in PowerPoint and other presentation apps"),
-    ("deckcraft", "Lusk Diapo Presentation (*.deckcraft)", "Lusk Diapo's own format: everything is kept"),
     ("pdf", "PDF (*.pdf)", "A fixed copy that keeps its layout on any device"),
     ("outline", "Outline (*.txt)", "The slide titles and bullet text as plain text"),
     ("rtf", "Outline/RTF (*.rtf)", "The slide titles and bullet text for word processors"),
