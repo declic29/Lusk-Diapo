@@ -134,11 +134,5 @@ attributions des images et polices.
 
 Lusk Diapo est un logiciel libre, sous licence [MIT](LICENSE-MIT) ou [Apache 2.0](LICENSE-APACHE),
 au choix. © 2026 Lusk, association loi 1901.
-
-Lusk Diapo est dérivé de DeckCraft, Copyright (c) 2026 ArtCraft Team and the DeckCraft
-contributors, publié sous les mêmes licences. Les mentions obligatoires sont dans [NOTICE](NOTICE),
-et l'auteur, la source et la licence de chaque image et police sont dans
-[ATTRIBUTION.md](ATTRIBUTION.md).
-
 Le logo de Lusk Diapo appartient à l'association Lusk. Aucune icône ni image ne provient de
 Microsoft Office ou d'un autre logiciel commercial.
